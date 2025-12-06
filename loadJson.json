@@ -1,0 +1,116 @@
+{
+  "SettingModel": {
+    "version": 5,
+    "skel": "CH0229_home.skel",
+    "atlas": "CH0229_home.atlas",
+    "eyeTouch": "Touch_Me",
+    "idol": "Idle_01",
+    "x": 755,
+    "y": 850,
+    "scale": 0.45,
+    "angle": 0,
+    "bgmVolume": 0.1,
+    "talkVolume": 0.5,
+    "showTouch": false,
+    "panelDisplay": false,
+    "showTalkDialog": true,
+    "textX": 620,
+    "textY": 485,
+    "textSize": 24,
+    "autoTalk": 0,
+    "resolution": "2k",
+    "startAnimation": "Start_Idle_01",
+    "startScene": true,
+    "language": "Bahasa Indonesia"
+  },
+  "EventInfos" : [
+    {"BoneName": "bone5", "Width": 1500, "Height": 800, "Animations":
+    ["Talk_01_M","Talk_02_M","Talk_03_M","Talk_04_M","Talk_05_M"],
+	"AnimationIndex": 10, "TextIndex":  0, "ClickType" : "pointerdown", "EmptyAnimation": true},
+
+    {"BoneName": "bone27", "Width": 800, "Height": 500, "Animations":
+	["Pat_01_M"], 
+	"AnimationIndex": 20, "TextIndex":  0, "ClickType" :  "pointerdown", "EmptyAnimation": false}
+	
+  ],
+  "AnimationsTexts" : {
+    "中文": {
+      "audio/CH0229_MemorialLobby_1_1": "老师，请看……是极光呢。",
+      "audio/CH0229_MemorialLobby_1_2": "传说里——那是天空的守护者们",
+      "audio/CH0229_MemorialLobby_1_3": "正在享受宴会的身影。",
+      "audio/CH0229_MemorialLobby_2_1": "曾以为会永远陪伴在侧的人们，",
+      "audio/CH0229_MemorialLobby_2_2": "却已……再无重逢之日。",
+      "audio/CH0229_MemorialLobby_3_1": "世界依旧冰冷，遥远得仿佛没有尽头。",
+      "audio/CH0229_MemorialLobby_3_2": "可我仍仰望极光，怀抱希望——",
+      "audio/CH0229_MemorialLobby_4_1": "只因在这片天地，到最后仍愿与我同在的",
+      "audio/CH0229_MemorialLobby_4_2": "「搭档」就在身旁。",
+      "audio/CH0229_MemorialLobby_5_1": "呵呵。是的，此刻的设定便是如此，「老师」。",
+      "audio/CH0229_MemorialLobby_5_2": "拍照的事，就拜托您了？"
+    },
+    "日本語": {
+      "audio/CH0229_MemorialLobby_1_1": "先生、ご覧ください……オーロラですわ。",
+      "audio/CH0229_MemorialLobby_1_2": "物語では、空の守護者の方々が――",
+      "audio/CH0229_MemorialLobby_1_3": "宴を楽しむ様子がそう見えているのだと言われております。",
+      "audio/CH0229_MemorialLobby_2_1": "いつも一緒にいられると思っていた方々とは",
+      "audio/CH0229_MemorialLobby_2_2": "もう……二度と会えませんけれど。",
+      "audio/CH0229_MemorialLobby_3_1": "世界はこれまで通り、どこまでも冷たく、遠いだけでしょう。",
+      "audio/CH0229_MemorialLobby_3_2": "それでも私がオーロラを見上げ、希望を抱くのは――",
+      "audio/CH0229_MemorialLobby_4_1": "この場所で、最後まで私と共にいてくださる",
+      "audio/CH0229_MemorialLobby_4_2": "「パートナー」がいるからなのでしょうね。",
+      "audio/CH0229_MemorialLobby_5_1": "ふふっ。ええ、今はそういう設定ですわ、「先生」。",
+      "audio/CH0229_MemorialLobby_5_2": "お写真、よろしくお願いいたしますわね？"
+    },
+    "English": {
+      "audio/CH0229_MemorialLobby_1_1": "Sensei, please look... it's the aurora.",
+      "audio/CH0229_MemorialLobby_1_2": "In the tales, they say—",
+      "audio/CH0229_MemorialLobby_1_3": "it is the very image of the sky's guardians enjoying their feast.",
+      "audio/CH0229_MemorialLobby_2_1": "The ones I thought would stay beside me forever",
+      "audio/CH0229_MemorialLobby_2_2": "are already... people I shall never meet again.",
+      "audio/CH0229_MemorialLobby_3_1": "The world remains as cold and endlessly distant as ever.",
+      "audio/CH0229_MemorialLobby_3_2": "Yet I still lift my eyes to the aurora and hold on to hope—",
+      "audio/CH0229_MemorialLobby_4_1": "because here, at the end of all things, there is a \"partner\"",
+      "audio/CH0229_MemorialLobby_4_2": "who chooses to remain with me.",
+      "audio/CH0229_MemorialLobby_5_1": "Fufu. Yes, that is the role I play for now, \"Sensei.\"",
+      "audio/CH0229_MemorialLobby_5_2": "Do be sure to take a lovely photograph, won't you?"
+    },
+    "Tiếng Việt": {
+      "audio/CH0229_MemorialLobby_1_1": "Thầy ơi, nhìn kìa... cực quang kìa.",
+      "audio/CH0229_MemorialLobby_1_2": "Trong truyện kể, người ta nói—",
+      "audio/CH0229_MemorialLobby_1_3": "đó là hình ảnh những vị thần bầu trời đang dự yến tiệc.",
+      "audio/CH0229_MemorialLobby_2_1": "Những người từng ngỡ sẽ mãi bên em,",
+      "audio/CH0229_MemorialLobby_2_2": "giờ đã... không bao giờ gặp lại.",
+      "audio/CH0229_MemorialLobby_3_1": "Thế giới vẫn lạnh lẽo và xa vời vô tận.",
+      "audio/CH0229_MemorialLobby_3_2": "Thế mà em vẫn ngước nhìn cực quang và ôm hy vọng—",
+      "audio/CH0229_MemorialLobby_4_1": "bởi tại nơi này, đến phút cuối vẫn có \"đối tác\"",
+      "audio/CH0229_MemorialLobby_4_2": "chọn ở lại bên em.",
+      "audio/CH0229_MemorialLobby_5_1": "Hihi. Vâng, vai diễn của em bây giờ là thế, \"Thầy\" ạ.",
+      "audio/CH0229_MemorialLobby_5_2": "Nhờ Thầy chụp giúp em một tấm thật đẹp nhé?"
+    },
+    "Русский": {
+      "audio/CH0229_MemorialLobby_1_1": "Сэнсэй, посмотрите... это северное сияние.",
+      "audio/CH0229_MemorialLobby_1_2": "В легендах говорят—",
+      "audio/CH0229_MemorialLobby_1_3": "что это празднующие хранители небес.",
+      "audio/CH0229_MemorialLobby_2_1": "Те, кого я считала вечными спутниками,",
+      "audio/CH0229_MemorialLobby_2_2": "уже... никогда не вернутся.",
+      "audio/CH0229_MemorialLobby_3_1": "Мир по-прежнему холоден и бесконечно далёк.",
+      "audio/CH0229_MemorialLobby_3_2": "Но я всё смотрю на сияние и храню надежду—",
+      "audio/CH0229_MemorialLobby_4_1": "потому что здесь, до самого конца, со мной есть",
+      "audio/CH0229_MemorialLobby_4_2": "«партнёр», который остался.",
+      "audio/CH0229_MemorialLobby_5_1": "Фуфу. Да, сейчас моя роль именно такова, «Сэнсэй».",
+      "audio/CH0229_MemorialLobby_5_2": "Снимите меня, пожалуйста, получше?"
+    },
+    "Bahasa Indonesia": {
+      "audio/CH0229_MemorialLobby_1_1": "Sensei, liat deh... auroranya muncul.",
+      "audio/CH0229_MemorialLobby_1_2": "Kalo kata legenda sih—itu bayangan para penjaga langit",
+      "audio/CH0229_MemorialLobby_1_3": "yang lagi asik nikmatin pesta mereka.",
+      "audio/CH0229_MemorialLobby_2_1": "Dulu aku kira mereka bakal terus bareng aku,",
+      "audio/CH0229_MemorialLobby_2_2": "Tapi ternyata... kita udah nggak bisa ketemu lagi.",
+      "audio/CH0229_MemorialLobby_3_1": "Dunia emang masih dingin, rasanya jauh dan nggak ada ujungnya.",
+      "audio/CH0229_MemorialLobby_3_2": "Tapi aku tetep natap aurora itu sambil nyimpen harapan—",
+      "audio/CH0229_MemorialLobby_4_1": "Soalnya di sini, ada 'Partner' yang mau nemenin aku sampe akhir,",
+      "audio/CH0229_MemorialLobby_4_2": "yang tetep stay di sampingku.",
+      "audio/CH0229_MemorialLobby_5_1": "Hehe. Iya, sekarang kan skenarionya emang gitu, 'Sensei'.",
+      "audio/CH0229_MemorialLobby_5_2": "Tolong fotoin aku yang cakep ya?"
+    }
+  }
+}
